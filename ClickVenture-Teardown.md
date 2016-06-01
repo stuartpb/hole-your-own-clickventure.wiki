@@ -1,0 +1,3 @@
+A ClickVenture is specified as an HTML page containing a bunch of `<div>` elements with the "clickventure-node" class, representing scenes in the ClickVenture. Each of these nodes have "clickventure-node-link" class `<div>` children, containing buttons that, when clicked, proceed to a new node (except for story-ending nodes, which only have a "Start Over" button).
+
+Each ClickVenture node has a "data-node-id" attribute containing a unique ID for that node (typically, a number - not necessarily the number of that node's position in the story or tree, though). Each link div has a "data-target-node" attribute, which contains the ID of the node that will be visited when clicking that link.
